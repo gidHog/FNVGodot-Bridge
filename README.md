@@ -9,8 +9,59 @@ A real-time **Vulkan Forward+ replacement renderer** for *Fallout: New Vegas* (`
 ---
 ## Screenshots
 Taken on a RTX 5090/ 9800x3d in '4k', with upscaled Textures (4x)
-
-
+<table>
+  <tr>
+    <td width="33.3%">
+      <a href="https://github.com/gidHog/FNVGodot-Bridge/blob/f318fbe4fe585e0cfc159c0bb4822f2a55e09495/Screenshots/2026-11-27T23-51-18_1_godot.png">
+        <img src="https://github.com/gidHog/FNVGodot-Bridge/blob/f318fbe4fe585e0cfc159c0bb4822f2a55e09495/Screenshots/2026-11-27T23-51-18_1_godot.png?raw=true" alt="Screenshot 1" style="width:100%; border-radius: 6px;">
+      </a>
+    </td>
+    <td width="33.3%">
+      <a href="https://github.com/gidHog/FNVGodot-Bridge/blob/f318fbe4fe585e0cfc159c0bb4822f2a55e09495/Screenshots/2026-11-28T00-48-35_1_godot.png">
+        <img src="https://github.com/gidHog/FNVGodot-Bridge/blob/f318fbe4fe585e0cfc159c0bb4822f2a55e09495/Screenshots/2026-11-28T00-48-35_1_godot.png?raw=true" alt="Screenshot 2" style="width:100%; border-radius: 6px;">
+      </a>
+    </td>
+    <td width="33.3%">
+      <a href="https://github.com/gidHog/FNVGodot-Bridge/blob/f318fbe4fe585e0cfc159c0bb4822f2a55e09495/Screenshots/2026-11-28T00-49-05_1_godot.png">
+        <img src="https://github.com/gidHog/FNVGodot-Bridge/blob/f318fbe4fe585e0cfc159c0bb4822f2a55e09495/Screenshots/2026-11-28T00-49-05_1_godot.png?raw=true" alt="Screenshot 3" style="width:100%; border-radius: 6px;">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%">
+      <a href="https://github.com/gidHog/FNVGodot-Bridge/blob/f318fbe4fe585e0cfc159c0bb4822f2a55e09495/Screenshots/2026-11-28T01-17-06_1_godot.png">
+        <img src="https://github.com/gidHog/FNVGodot-Bridge/blob/f318fbe4fe585e0cfc159c0bb4822f2a55e09495/Screenshots/2026-11-28T01-17-06_1_godot.png?raw=true" alt="Screenshot 4" style="width:100%; border-radius: 6px;">
+      </a>
+    </td>
+    <td width="33.3%">
+      <a href="https://github.com/gidHog/FNVGodot-Bridge/blob/f318fbe4fe585e0cfc159c0bb4822f2a55e09495/Screenshots/2026-11-28T01-20-31_1_godot.png">
+        <img src="https://github.com/gidHog/FNVGodot-Bridge/blob/f318fbe4fe585e0cfc159c0bb4822f2a55e09495/Screenshots/2026-11-28T01-20-31_1_godot.png?raw=true" alt="Screenshot 5" style="width:100%; border-radius: 6px;">
+      </a>
+    </td>
+    <td width="33.3%">
+      <a href="https://github.com/gidHog/FNVGodot-Bridge/blob/f318fbe4fe585e0cfc159c0bb4822f2a55e09495/Screenshots/2026-11-28T01-21-20_1_godot.png">
+        <img src="https://github.com/gidHog/FNVGodot-Bridge/blob/f318fbe4fe585e0cfc159c0bb4822f2a55e09495/Screenshots/2026-11-28T01-21-20_1_godot.png?raw=true" alt="Screenshot 6" style="width:100%; border-radius: 6px;">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%">
+      <a href="https://github.com/gidHog/FNVGodot-Bridge/blob/f318fbe4fe585e0cfc159c0bb4822f2a55e09495/Screenshots/2026-11-28T01-23-12_1_godot.png">
+        <img src="https://github.com/gidHog/FNVGodot-Bridge/blob/f318fbe4fe585e0cfc159c0bb4822f2a55e09495/Screenshots/2026-11-28T01-23-12_1_godot.png?raw=true" alt="Screenshot 7" style="width:100%; border-radius: 6px;">
+      </a>
+    </td>
+    <td width="33.3%">
+      <a href="https://github.com/gidHog/FNVGodot-Bridge/blob/f318fbe4fe585e0cfc159c0bb4822f2a55e09495/Screenshots/2026-11-28T01-24-13_1_godot.png">
+        <img src="https://github.com/gidHog/FNVGodot-Bridge/blob/f318fbe4fe585e0cfc159c0bb4822f2a55e09495/Screenshots/2026-11-28T01-24-13_1_godot.png?raw=true" alt="Screenshot 8" style="width:100%; border-radius: 6px;">
+      </a>
+    </td>
+    <td width="33.3%">
+      <a href="https://github.com/gidHog/FNVGodot-Bridge/blob/f318fbe4fe585e0cfc159c0bb4822f2a55e09495/Screenshots/2026-11-28T01-32-10_1_godot.png">
+        <img src="https://github.com/gidHog/FNVGodot-Bridge/blob/f318fbe4fe585e0cfc159c0bb4822f2a55e09495/Screenshots/2026-11-28T01-32-10_1_godot.png?raw=true" alt="Screenshot 9" style="width:100%; border-radius: 6px;">
+      </a>
+    </td>
+  </tr>
+</table>
 
 
 ## Important Notice & Legal Disclaimer
@@ -191,4 +242,4 @@ Run **`play.bat`** (which automatically runs a one-time `--headless --import` to
 
 - **[xNVSE Team](https://github.com/xNVSE/NVSE)** & **[jazzisparis (JIP LN NVSE)](https://github.com/jazzisparis/JIP-LN-NVSE)** — Script extender infrastructure and reverse-engineered Gamebryo/FalloutNV structures.
 - **[Godot Engine](https://godotengine.org/)** — Godot 4.7 Vulkan Forward+ rendering engine.
-- **[[ComfyUI-SeedVR2_VideoUpscaler]**[(https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler) (Apache-2.0) and SeedVR2 diffusion weights hosted on HuggingFace.
+- **[ComfyUI-SeedVR2_VideoUpscaler]**[(https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler) (Apache-2.0) and SeedVR2 diffusion weights hosted on HuggingFace.
