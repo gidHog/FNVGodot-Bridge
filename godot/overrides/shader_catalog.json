@@ -1,0 +1,68 @@
+{
+	"BSShaderNoLightingProperty:21": {
+		"class": "BSShaderNoLightingProperty",
+		"count": 411.0,
+		"example": "pFlames01",
+		"type": 21.0
+	},
+	"BSShaderPPLightingProperty:8": {
+		"class": "BSShaderPPLightingProperty",
+		"count": 5203.0,
+		"example": "Terrain LOD | Level 32 | Cells (-64,-64)-(-33,-33)",
+		"type": 8.0
+	},
+	"GeometryDecalShaderProperty:3": {
+		"class": "GeometryDecalShaderProperty",
+		"count": 9.0,
+		"example": "Decal",
+		"type": 3.0
+	},
+	"Lighting30ShaderProperty:12": {
+		"class": "Lighting30ShaderProperty",
+		"count": 52.0,
+		"example": "FaceGenHairNoHat",
+		"type": 12.0
+	},
+	"Lighting30ShaderProperty:8": {
+		"class": "Lighting30ShaderProperty",
+		"count": 40.0,
+		"example": "Decal",
+		"type": 8.0
+	},
+	"NiShadeProperty:4294967295": {
+		"class": "NiShadeProperty",
+		"count": 414.0,
+		"example": "",
+		"type": 4294967295.0
+	},
+	"SkyShaderProperty:13": {
+		"class": "SkyShaderProperty",
+		"count": 11.0,
+		"example": "AtmosphereDome:0",
+		"type": 13.0
+	},
+	"SpeedTreeBranchShaderProperty:10": {
+		"class": "SpeedTreeBranchShaderProperty",
+		"count": 393.0,
+		"example": "",
+		"type": 10.0
+	},
+	"SpeedTreeLeafShaderProperty:6": {
+		"class": "SpeedTreeLeafShaderProperty",
+		"count": 786.0,
+		"example": "",
+		"type": 6.0
+	},
+	"TallGrassShaderProperty:4": {
+		"class": "TallGrassShaderProperty",
+		"count": 40.0,
+		"example": "",
+		"type": 4.0
+	},
+	"WaterShaderProperty:14": {
+		"class": "WaterShaderProperty",
+		"count": 75,
+		"example": "Water LOD | Level 32 | Cells (-32,-32)-(-1,-1)",
+		"type": 14.0
+	}
+}

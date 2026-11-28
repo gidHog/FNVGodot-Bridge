@@ -1,0 +1,41 @@
+# Godot 4 editor & import cache
+godot/.godot/
+*.import
+
+# External AI-upscaled / PBR texture overrides (hosted on HuggingFace or generated via material_upgrade.bat)
+godot/overrides/textures/*
+!godot/overrides/textures/.gdignore
+
+# SeedVR2 model weights (HuggingFace) & cloned SeedVR2 CLI repo
+SEEDVR2/*
+!SEEDVR2/.gitkeep
+seedvr2_videoupscaler/
+
+# Python virtual environment & upgrade scratch folders
+tools/venv/
+tools/material_upgrade/work/
+tools/material_upgrade/compare/
+__pycache__/
+*.py[cod]
+
+# C++ / MSBuild intermediate & debug artifacts
+plugin/Debug/
+plugin/Release/
+plugin/x64/
+plugin/.vs/
+*.obj
+*.pdb
+*.ipdb
+*.iobj
+*.ilk
+*.exp
+*.tlog
+*.log
+
+# Third-party SDK checkouts (xNVSE / JIP LN) when building from source
+third_party/
+
+# Runtime diagnostics & captures
+reports/
+screenshots/
+*.dmp

@@ -1,0 +1,6 @@
+[Godot]
+Enabled=1
+Exe=Godot_v4.7.2-stable_win64.exe
+; Point Project to the absolute path of this repository's godot/ folder:
+Project=C:\FNVGodot\godot
+Borderless=1

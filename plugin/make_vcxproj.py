@@ -1,0 +1,18 @@
+"""Generates GodotBridge.vcxproj from the xNVSE plugin example project."""
+import re, os
+here = os.path.dirname(os.path.abspath(__file__))
+src = os.path.join(here, '..', 'third_party', 'xnvse', 'nvse_plugin_example', 'nvse_plugin_example.vcxproj')
+BS = chr(92)
+s = open(src, encoding='utf-8-sig').read()
+s = s.replace('..' + BS + 'nvse' + BS, '..' + BS + 'third_party' + BS + 'xnvse' + BS + 'nvse' + BS)
+s = s.replace('..' + BS + 'common' + BS, '..' + BS + 'third_party' + BS + 'xnvse' + BS + 'common' + BS)
+s = s.replace('$(SolutionDir)' + BS + '..', '$(ProjectDir)..' + BS + 'third_party' + BS + 'xnvse')
+s = s.replace('$(SolutionDir);', '')
+s = s.replace('<PlatformToolset>v145', '<PlatformToolset>v143')
+s = re.sub(r'<PostBuildEvent>.*?</PostBuildEvent>', '', s, flags=re.S)
+s = re.sub(r'\s*<ClInclude Include="fn_[^"]*" />', '', s)
+s = s.replace('NVSE_PLUGIN_EXAMPLE_EXPORTS', 'GODOTBRIDGE_EXPORTS')
+s = s.replace('<Link>', '<Link>\n      <AdditionalDependencies>ws2_32.lib;%(AdditionalDependencies)</AdditionalDependencies>')
+open(os.path.join(here, 'GodotBridge.vcxproj'), 'w', encoding='utf-8').write(s)
+open(os.path.join(here, 'exports.def'), 'w').write('LIBRARY\t"GodotBridge"\nEXPORTS\nNVSEPlugin_Query\nNVSEPlugin_Load\n')
+print('ok')
